@@ -157,29 +157,29 @@ Résolution de l'équation \(Z^2 = 1 + i\) via deux méthodes : forme algébriqu
 <!-- --- -->
 
 
-<!-- --- -->
+---
 
-<!-- ## [F5](./Fiche5-integrales.pdf) -->
+## [F5](./Fiche5-integrales.pdf)
 
 
-<!-- **changement de variables** -->
+**changement de variables**
 
-<!-- - [exo 5](./sol_5_5.html) -->
-<!-- - [exo 6](./Fiche5Ex6.pdf) -->
-<!-- - [exo 7](./Fiche5Ex7.pdf) -->
-<!-- - [exo 7](./sol_5_7.html) -->
+- [exo 5](./sol_5_5.html)
+- [exo 6](./Fiche5Ex6.pdf)
+- [exo 7](./Fiche5Ex7.pdf)
+- [exo 7](./sol_5_7.html)
 
 <!-- - [exo 8b](https://www.wolframalpha.com/input?i=primitive++sqrt%28t%5E2+-+4%29) -->
 <!-- - [exo 8c](https://www.wolframalpha.com/input?i=primitive++sqrt%289+-+4t%5E2%29) -->
 
-<!-- **intégration par parties** -->
+**intégration par parties**
 
-<!-- - [exo 9](./sol_5_9.html) -->
+- [exo 9](./sol_5_9.html)
 
-<!-- **décomposition en éléments simples** -->
+**décomposition en éléments simples**
 
-<!-- - [exo 11](./sol_5_11.html) -->
-<!-- - [exo 11d](https://www.wolframalpha.com/input?i=primitive+1%2F%28x%5E2+-+3x+%2B+2%29) -->
+- [exo 11](./sol_5_11.html)
+- [exo 11d](https://www.wolframalpha.com/input?i=primitive+1%2F%28x%5E2+-+3x+%2B+2%29)
 
 <!-- **miscellaneous** -->
 
