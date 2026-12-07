@@ -319,7 +319,6 @@ où :
 
 ## [F2](./Fiche2-sommes-produits.pdf)
 
-
 - [quick_test 2026](./CC2_2026_corr.pdf)
 - [quick test 2023](./qt2.pdf)
 

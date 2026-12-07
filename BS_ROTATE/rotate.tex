@@ -3,6 +3,7 @@
 \usepackage{amsmath}
 \usepackage{amsfonts}
 \usepackage{amssymb}
+\usepackage{array}
 % \usepackage{makeidx}
 
 
@@ -106,6 +107,16 @@ So such a prime can be represented as a sum of squares and the
 representation is \textit{primitive} that is the integers $a,b$ must
 be coprime.
 
+ \begin{figure}[hb]
+    \centering
+    \includegraphics[width=.8\textwidth]{prime_square.png}
+    \caption{An ideal quadrilateral in $\HH$. 
+    The $\lambda$ lengths of the arcs are marked,
+in particular the arc with end point
+$a/b$ and $-b/a$ which is invariant under $z\mapsto -1/z$ has length $a^2 + b^2$.}
+\label{fig: prime_square}
+\end{figure}
+
 \subsection{Markoff numbers}
 
 
@@ -148,6 +159,8 @@ numbers:
   $$m =Np^k$$
   where $p$ is an odd prime and $N \leq 10^{35}$ is another Markoff number. Then $m$ is unique.
   \end{thm}
+
+
  
 In fact every Markoff number can be written as a primitive  sum of
 squares, that is just as for the primes in Fermat's theorem above there are coprime positive integers such that $$m = a^2 + b^2.$$
@@ -157,7 +170,7 @@ squares and use it to extend the results of Baragar, Button, Lang
 and Tan, and Aigner's theorem. 
 Our proof of Mong and Tan's $5p^k$ result is summarised in Figure \ref{fig: Ford circles} and Figure \ref{fig: rotated balls}
 
- \begin{figure}[ht]
+ \begin{figure}[hb]
     \centering
     \includegraphics[width=1\textwidth]{./rotate_1+2i_.png}
     \caption{Visualising Lang and Tan's $5p$ claim. The blue
@@ -227,15 +240,19 @@ For the first few Markoff numbers (all of which are Fibonacci
 numbesr with the exception of $29$) we have the following representations as sums of squares:
 
 \begin{center}
-\begin{tabular}{c|c}
-Markoff number $m$ & $m = a^2 + b^2$ \\
+\begin{tabular}{c|>{$}c<{$}}
+Markoff number m & m = a^2 + b^2 \\
 \hline
-$2$ & $1^2 + 1^2$ \\
-$5$ & $1^2 + 2^2$ \\
-$13$ & $2^2 + 3^2$ \\
-$29$ & $2^2 + 5^2$ \\
-$34$ & $3^2 + 5^2$ \\
-$89$ & $5^2 + 8^2$ \\
+2 & 1^2 + 1^2 \\
+5 & 1^2 + 2^2 \\
+13 & 2^2 + 3^2 \\
+29 & 2^2 + 5^2 \\
+34 & 3^2 + 5^2 \\
+89 & 5^2 + 8^2 \\
+169 & 5^2 + 12^2 \\
+194 & 5^2 + 13^2 \\
+233 & 8^2 + 13^2 \\
+433 & 12^2 + 17^2
 \end{tabular}
 \end{center}
 
