@@ -29,6 +29,15 @@ title: Home
 
 ## What I'm doing....
 
+Other than making cynical jokes about the demise of modern number
+theory I have been :
+
+- Judging SCUDEMXI 2026
+- IRGA grants panel
+- Invigilating the final exam on the last day of term
+
+---
+
 
 Reading [this](https://terrytao.wordpress.com/2026/10/11/illustration-beyond-proof/?fbclid=IwY2xjawU6sjxleHRuA2FlbQIxMQBwZG9mBXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR6en00w15Di7G4Rm4p8A1dPoCnSIq9nuuU6eWrvoVCkr61o7ePRpdJ80y00lg_aem_xM7g82_JQ3SZhtq0svtH5A) and wondering what to do with my Claude license.
 
